@@ -1,0 +1,58 @@
+print("*" * 40)
+print("    PERSONAL INFORMATION MANAGER")
+print("*" * 40)
+print()
+
+print("Please enter your personal information:")
+print("-" * 30)
+
+name = input("Enter your name: ").strip()
+while name == "":
+    print("Name cannot be empty!")
+    name = input("Enter your name: ").strip()
+
+age_input = input("Enter your age: ").strip()
+while not age_input.isdigit() or int(age_input) <= 0:
+    print("Please enter a valid age (numbers only).")
+    age_input = input("Enter your age: ").strip()
+age = int(age_input)
+
+city = input("Enter your city: ").strip()
+while city == "":
+    print("City cannot be empty!")
+    city = input("Enter your city: ").strip()
+
+hobby = input("Enter your hobby: ").strip()
+while hobby == "":
+    print("Hobby cannot be empty!")
+    hobby = input("Enter your hobby: ").strip()
+
+favorite_food = input("What's your favorite food? ").strip()
+while favorite_food == "":
+    print("Please enter a valid food!")
+    favorite_food = input("What's your favorite food? ").strip()
+
+favorite_color = input("What's your favorite color? ").strip()
+while favorite_color == "":
+    print("Please enter a valid color!")
+    favorite_color = input("What's your favorite color? ").strip()
+
+age_in_months = age * 12
+print()
+print("*" * 40)
+print("        YOUR INFORMATION")
+print("*" * 40)
+print()
+
+print(f"Name: {name.title()}")
+print(f"Age: {age} years ({age_in_months} months old)")
+print(f"City: {city.title()}")
+print(f"Hobby: {hobby.capitalize()}")
+print()
+print(f"Favorite Food: {favorite_food.title()}")
+print(f"Favorite Color: {favorite_color.title()}")
+print()
+
+print("*" * 40)
+print("Thanks for using the Personal Information Manager!")
+print("*" * 40)
